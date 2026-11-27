@@ -1,8 +1,8 @@
 # Gobble Run — The Great Thanksgiving Escape
 
-![Bounty](https://make.fun/badge/turkey-run-game-01.svg)
-![Rank](https://make.fun/badge/turkey-run-game-01/satriax30-commits/makefun-turkey-run-game/rank.svg)
-![Reward](https://make.fun/badge/turkey-run-game-01/satriax30-commits/makefun-turkey-run-game/reward.svg)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/satriax30-commits/makefun-turkey-run-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/satriax30-commits/makefun-turkey-run-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 Farmer Bram lit the oven. Gus the turkey has other plans. **Gobble Run** is a
 complete, original turkey escape game that runs offline in a desktop browser
